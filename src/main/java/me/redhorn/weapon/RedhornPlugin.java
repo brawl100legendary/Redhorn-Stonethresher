@@ -690,3 +690,4 @@ public final class RedhornPlugin extends org.bukkit.plugin.java.JavaPlugin
     }
 
     // ==========================================
+        }}
